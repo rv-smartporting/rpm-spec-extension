@@ -478,7 +478,7 @@
         "filesDirectives": {
             "patterns": [
                 {
-                    "match": "(%(?:defattr|attr|config|verify|defverify|caps|lang|dev))(\\([^)]*\\))?",
+                    "match": "(%(?:defattr|attr|config|verify|defverify|caps|lang|dev))\\b(\\([^)]*\\))?",
                     "captures": {
                         "1": {
                             "name": "keyword.other.files.spec"
