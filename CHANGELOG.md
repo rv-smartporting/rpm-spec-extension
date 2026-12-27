@@ -2,6 +2,10 @@
 
 RPM Spec Plugin Change Log
 
+## [V0.0.7] - 2026-12-27
+
+- Fixed syntax highlighting for `%configure` and other macros whose names start with a file directive such as `%config` ([#6](https://github.com/rv-smartporting/rpm-spec-extension/issues/6)).
+
 ## [V0.0.6] - 2026-11-21
 
 - Added a GitHub Actions workflow that publishes the extension to the VS Code Marketplace using Trusted Publishing (OIDC), removing the need for an Azure DevOps Personal Access Token
